@@ -401,6 +401,7 @@ bdi {
     border-bottom-color: var(--line);
   }
   .nav-links .try-link a {
+    background: var(--hl);
     grid-column: auto;
     border: 2px solid var(--line);
     border-radius: 6px;
